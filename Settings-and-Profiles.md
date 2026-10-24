@@ -10,6 +10,10 @@ edited as text files in `~/Library/Application Support/Mouse/`:
 Changes to `current.toml` are applied within a second, without a restart.
 A full example with comments: [`config.example.toml`](../blob/main/config.example.toml).
 
+The **Device** tab shows, read-only, the mouse name, serial number,
+firmware and bootloader versions, battery, connection and the computers
+paired with each Easy-Switch channel.
+
 ## Profiles
 
 A profile is a template. Choosing one (in the menu bar menu or in

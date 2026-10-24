@@ -5,7 +5,7 @@ From the source folder, run `cargo run -- <command>`:
 | Command | What it does |
 |---|---|
 | `list` | Detected Logitech devices |
-| `info` | Model, battery and features of the mouse |
+| `info` | Model, firmware, serial number, battery, Easy-Switch channels and features of the mouse |
 | `dpi [value]` | Show or set DPI |
 | `smartshift [free\|1-255]` | Show or set SmartShift |
 | `wheel [--hires on\|off] [--ratchet on\|off]` | Scroll wheel options |
