@@ -51,8 +51,13 @@ speed = 100               # percent, scroll mode only
 [scroll]
 direction = "standard"    # standard or natural (mouse wheel only)
 speed = 100               # percent, 10-1000
-smoothing = 0             # percent, 0-90
+smoothing = 0             # percent, 0-90 (not used with trackpad = true)
+trackpad = false          # experimental: wheel scrolls like a trackpad
 ```
+
+With `trackpad = true` (Settings > Scrolling > Wheel scrolling: Like a
+trackpad) the wheel moves the page smoothly in pixels and glides on after a
+fast spin; pressing Cmd, Ctrl or Option during the glide stops it.
 
 Any key can be left out; a missing key leaves that setting untouched.
 

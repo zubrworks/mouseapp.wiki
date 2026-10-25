@@ -18,6 +18,7 @@ moving.
 
 ```toml
 [gestures]
+trackpad_swipe = false # experimental: switch desktops like a trackpad swipe
 threshold = 50         # movement that counts as a gesture, 1-10000
 click = "mission_control"
 up = "mission_control"
@@ -25,6 +26,12 @@ down = "app_expose"
 left = "desktop_left"
 right = "desktop_right"
 ```
+
+With `trackpad_swipe = true` (Settings > Gestures > Desktops like a
+trackpad) and left / right set to `desktop_left` / `desktop_right`, the
+desktop follows the mouse while the button is held; on release it moves on
+or comes back, depending on distance and speed. Up / down with
+`mission_control` / `app_expose` open through the Dock.
 
 A button set to `"gestures"` gets its own section, e.g. `[gestures.middle]`,
 with the same keys.
